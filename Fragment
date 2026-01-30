@@ -1,0 +1,24 @@
+#*********************************************************
+#* From C PROGRAMMING: A MODERN APPROACH, Second Edition *
+#* By K. N. King Copyright 2000-2010, 1996 W.W. Norton & *
+#* Company. All rights reserved.                         *
+#* This code may not be copied or distributed in any *
+#* form without permission.                             *
+#*********************************************************
+
+# dweight.c (Chapter 16, page 392)
+# Determines whether a person is underweight, normal weight,
+# overweight, or obese based on weight and height.
+
+
+i = 7
+j = 8
+i *= j + 1
+print(i, j)
+
+i = 7
+j = 8
+k = 3
+j -= k
+i -= j
+print(i, j, k)

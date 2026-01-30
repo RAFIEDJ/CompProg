@@ -1,0 +1,23 @@
+#*********************************************************
+#* From C PROGRAMMING: A MODERN APPROACH, Second Edition *
+#* By K. N. King Copyright 2000-2010, 1996 W.W. Norton & *
+#* Company. All rights reserved.                         *
+#* This code may not be copied or distributed in any *
+#* form without permission.                             *
+#*********************************************************
+
+# dweight.c (Chapter 16, page 392)
+# Determines whether a person is underweight, normal weight,
+# overweight, or obese based on weight and height.
+
+
+print("Item\tUnit\t\tPurchase\n\t\"Price\"\\Kg\n")
+print("Enter first fraction: ")
+num1, denom1= map (int, input().split('/'));
+print("Enter second fraction: ");
+num2, denom2= map (int, input().split('/'));
+
+result_num = num1 * denom2 + num2 * denom1;
+result_denom = denom1 * denom2;
+
+print(f"The sum is: {result_num}/{result_denom}")

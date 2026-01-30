@@ -19,7 +19,7 @@ height = 8
 length = 12
 width = 10
 volume = height * length * width
-weight = (volume +165) / 166
+weight = (volume +165) // 166
 
 print("Dimensions: ", length, "x", width, "x", height)
 print("Volume (cubic inches): ", volume)
